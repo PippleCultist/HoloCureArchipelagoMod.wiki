@@ -1,0 +1,48 @@
+# End Goal
+
+There are currently 5 goals implemented
+
+## Stage
+This requires clearing all normal stages up to Stage 5 once with any Hololive member
+
+## Stage Hard
+This requires clearing all hard stages up to Stage 4 (Hard) once with any Hololive member
+
+## Shop
+This requires buying out every upgrade in the shop
+
+## Stage Member
+This requires clearing any stage with X unique Hololive members (X is an option from 1 to 47). (Note: Generation may fail if there aren't enough Hololive members due to removing too many from the whitelist)
+
+## Achievement
+This requires obtaining X achievements (X is an option from 1 to 201). (Note: Generation may fail if there aren't enough achievements possible due to setting the options to turn off specific locations)
+
+# Options
+
+## Grindy Checks
+
+Enabling this option will include gachikoi, tower of suffering, and get some help into the list of possible checks
+
+## Enable Stage
+
+Turning this option off will prevent any Stage mode from appearing. If HoloHouse randomization isn't turned on, or if the goal is Stage, Stage Hard, or Stage Member, then it will be ignored and Stages will appear as items.
+
+## Enable HoloHouse Randomization
+
+Turning this option off will prevent HoloHouse from appearing and removes all holohouse items/checks.
+
+## Enable Unique Enemy Checks
+
+Enabling this option will add enemy checks corresponding to their fan letters. This doesn't require picking up the fan letter, and will only require 1 kill for each enemy
+
+## Hololive Member Whitelist
+
+This contains the list of allowed Hololive members. Removing a Hololive member from the whitelist will remove the corresponding items and checks. If you remove all of them, it will default to allowing every Hololive member to prevent an impossible game.
+
+## Hololive Member Goal
+
+This only applies if Stage Member is selected as the goal. This determines how many Hololive member stage clears are required to reach the goal
+
+## Achievement Goal
+
+This only applies if Achievement is selected as the goal. This determines how many achievements are required to reach the goal
