@@ -46,3 +46,11 @@ This only applies if Stage Member is selected as the goal. This determines how m
 ## Achievement Goal
 
 This only applies if Achievement is selected as the goal. This determines how many achievements are required to reach the goal
+
+# Checks
+
+The full list of checks are every achievement, every shop upgrade, obtain 50 farm plants for each plant, obtain 50 fish for each fish, cook 10 recipes for each recipe, make every axe, make every pickaxe, every woodcutting level, every mining level, and defeat 1 of every unique enemy. Some of these checks can be enabled/disabled depending on the options
+
+# Items
+
+The full list of items are every stage, HoloHouse, characters, weapons, items, shop upgrades, farm soils, farm seeds, fishing rods, axes, and pickaxes. The filler item is 1000 HoloCoins. Some of these items can be enabled/disabled depending on the options
