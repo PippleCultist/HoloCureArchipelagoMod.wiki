@@ -29,7 +29,7 @@ Turning this option off will prevent any Stage mode from appearing. If HoloHouse
 
 ## Enable HoloHouse Randomization
 
-Turning this option off will prevent HoloHouse from appearing and removes all holohouse items/checks.
+Turning this option off will prevent HoloHouse from appearing and removes all holohouse items/checks. Turning this option on, disabling stage, and choosing a goal that doesn't require stages (Eg. Shop) will give HoloHouse as a starting item.
 
 ## Enable Unique Enemy Checks
 
