@@ -47,6 +47,22 @@ This only applies if Stage Member is selected as the goal. This determines how m
 
 This only applies if Achievement is selected as the goal. This determines how many achievements are required to reach the goal
 
+## Item Pool Hololive Member Count
+
+This affects how many hololive members are selected from the whitelist to be put into the item pool. Corresponding items and locations will be affected.
+
+## Starting Hololive Member Count
+
+This affects how many hololive members you start the game with
+
+## Starting Weapon Count
+
+This affects how many weapons you start the game with
+
+## Starting Item Count
+
+This affects how many items you start the game with
+
 # Checks
 
 The full list of checks are every achievement, every shop upgrade, obtain 50 farm plants for each plant, obtain 50 fish for each fish, cook 10 recipes for each recipe, make every axe, make every pickaxe, every woodcutting level, every mining level, and defeat 1 of every unique enemy. Some of these checks can be enabled/disabled depending on the options
