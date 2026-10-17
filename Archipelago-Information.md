@@ -35,9 +35,13 @@ Turning this option off will prevent HoloHouse from appearing and removes all ho
 
 Enabling this option will add enemy checks corresponding to their fan letters. This doesn't require picking up the fan letter, and will only require 1 kill for each enemy
 
-## Hololive Member Whitelist
+## Hololive Member Include List
 
-This contains the list of allowed Hololive members. Removing a Hololive member from the whitelist will remove the corresponding items and checks. If you remove all of them, it will default to allowing every Hololive member to prevent an impossible game.
+This contains the list of Hololive members that will always be included in the item pool.
+
+## Hololive Member Exclude List
+
+This contains the list of Hololive members that will always be excluded in the item pool. Removing a Hololive member from the item pool will remove the corresponding items and checks. If you remove all of them, it will default to allowing every Hololive member to prevent an impossible game.
 
 ## Hololive Member Goal
 
@@ -49,7 +53,7 @@ This only applies if Achievement is selected as the goal. This determines how ma
 
 ## Item Pool Hololive Member Count
 
-This affects how many hololive members are selected from the whitelist to be put into the item pool. Corresponding items and locations will be affected.
+This affects how many hololive members are selected to be put into the item pool. Corresponding items and locations will be affected.
 
 ## Starting Hololive Member Count
 
@@ -62,6 +66,12 @@ This affects how many weapons you start the game with
 ## Starting Item Count
 
 This affects how many items you start the game with
+
+# Host Yaml
+
+## enable_location_hints
+
+This allows the players to view location hints for all their locations from their mod client.
 
 # Checks
 
