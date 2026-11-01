@@ -67,6 +67,14 @@ This affects how many weapons you start the game with
 
 This affects how many items you start the game with
 
+## Enable Easier Start
+
+Starts the player with 1 attack, speed, and haste upgrade
+
+## Achievement Count
+
+Randomly chooses X achievements to be valid locations. Required achievements for the current goal like clear stage for stage goal won't be randomized.
+
 # Host Yaml
 
 ## enable_location_hints
