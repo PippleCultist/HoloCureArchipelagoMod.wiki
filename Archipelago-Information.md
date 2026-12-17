@@ -75,6 +75,26 @@ Starts the player with 1 attack, speed, and haste upgrade
 
 Randomly chooses X achievements to be valid locations. Required achievements for the current goal like clear stage for stage goal won't be randomized.
 
+## Allow Stage Clear Randomization
+
+Having this enabled will allow for stage clear achievement locations to be randomized. This means that if your goal is stage member, only those that have been randomly selected will count towards the goal.
+
+## Shop Price Multiplier
+
+This will multiply all shop prices by X / 100
+
+## Achievement Exclude List
+
+This will prevent an achievement from being used. This may cause invalid generations if there aren't enough achievements for certain goals
+
+## Enable Item Level Locations
+
+This will add a location for each weapon/item level.
+
+## Enable Item Level Caps
+
+This will restrict you from upgrading a weapon/item until you get enough progressive items for it.
+
 # Host Yaml
 
 ## enable_location_hints
